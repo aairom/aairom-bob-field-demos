@@ -29,15 +29,15 @@ class DevAppSettings(AppSettings):
     # DO NOT USE IN PRODUCTION.
     
     # AWS Access Key (similar to JavaScript test case)
-    AWS_ACCESS_KEY:str = "AKIAIOSFODNN7EXAMPLE"
-    AWS_SECRET_KEY:str = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+    AWS_ACCESS_KEY:str = "xxxx"
+    AWS_SECRET_KEY:str = "cxxxxx"
     
     # GitHub Token
-    GITHUB_TOKEN:str = "ghp_1234567890abcdefghijklmnopqrstuvwxyz12"
+    GITHUB_TOKEN:str = "zzzzz"
     
     # API Keys
-    OPENAI_API_KEY:str = "sk-1234567890abcdefghijklmnopqrstuvwxyzABCDEF"
-    GOOGLE_API_KEY:str = "AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI"
+    OPENAI_API_KEY:str = "xxx"
+    GOOGLE_API_KEY:str = "yyy"
     
     # Database credentials
     DB_USERNAME:str = "admin"
